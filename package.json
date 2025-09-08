@@ -1,6 +1,6 @@
 {
   "name": "uniapp-sqliteplus",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "一个用于UniApp的SQLite数据库操作工具库，提供了简洁的API来操作SQLite数据库。",
   "main": "index.js",
   "scripts": {

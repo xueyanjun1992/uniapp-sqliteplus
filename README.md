@@ -292,3 +292,8 @@ await db.table('users').index.drop('idx_name');
 ## 许可证
 
 MIT
+
+## 开源地址
+github https://gitee.com/xueyanjun/uniapp-sqliteplus
+AND
+gitee https://github.com/xueyanjun1992/uniapp-sqliteplus
